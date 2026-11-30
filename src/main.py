@@ -1,15 +1,10 @@
-from data_preprocessing import load_data, show_histogram
+from pathlib import Path
+from data_preprocessing import process_data
 
-PATH = "data"
+
+PATH = str(Path(__file__).parent / "data")
 NB_BINS = 31
+SAMPLES_PER_BIN = 1000
+TEST_SIZE = 0.2
 
-
-# DATA
-data = load_data(PATH)
-show_histogram(data, NB_BINS)
-
-
-# MODEL
-
-
-# EVALUATE
+X_train, X_val, y_train, y_val = process_data(PATH, NB_BINS, SAMPLES_PER_BIN, TEST_SIZE)
