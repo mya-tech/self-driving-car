@@ -7,3 +7,5 @@ NB_BINS = 31
 SAMPLES_PER_BIN = 1000
 
 X_train, X_val, y_train, y_val = process_data(PATH, NB_BINS, SAMPLES_PER_BIN)
+
+#TODO: save model as model.h5
