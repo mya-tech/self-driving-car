@@ -15,7 +15,8 @@ def create_model(X_train, X_test, y_train, y_test, EPOCHS: int, BATCH_SIZE: int)
         layers.Dense(1164, activation="relu"),
         layers.Dense(100, activation="relu"),
         layers.Dense(50, activation="relu"),
-        layers.Dense(10, activation="softmax"),
+        layers.Dense(10, activation="relu"),
+        layers.Dense(1)
     ])
     opt = Adam(learning_rate=0.001)
     model.compile(optimizer=opt,
