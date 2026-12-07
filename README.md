@@ -11,7 +11,7 @@ This is a **supervised regression** problem: each training image is labeled with
 and the model predicts a continuous number (not a class).
 
 **Result:** the car drives the first track by itself in Autonomous Mode, including the curves and the bridge.
-Screen recording: [link]
+Screen recording: https://www.youtube.com/watch?v=zbaqAw_zYLE 
 
 ## Team and contributions
 
