@@ -6,7 +6,7 @@ from evaluation import  plot_history
 
 PATH = str(Path(__file__).parent / "data")
 NB_BINS = 31
-SAMPLES_PER_BIN = 1000
+SAMPLES_PER_BIN = 700
 EPOCHS = 10
 BATCH_SIZE = 32
 
