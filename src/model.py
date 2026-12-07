@@ -2,7 +2,7 @@ from keras import layers, Sequential
 from keras.optimizers import Adam
 from batch_generator import batch_generator
 
-def create_model(X_train, X_test, y_train, y_test, EPOCHS: int, BATCH_SIZE: int) -> Sequential:
+def create_model(X_train, X_test, y_train, y_test, EPOCHS: int, BATCH_SIZE: int):
 
     model = Sequential([
         layers.Input(shape=(66, 200, 3)),        
