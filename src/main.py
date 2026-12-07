@@ -12,5 +12,6 @@ BATCH_SIZE = 32
 
 X_train, X_val, y_train, y_val = process_data(PATH, NB_BINS, SAMPLES_PER_BIN)
 
-model_h5 = create_model(X_train, X_val, y_train, y_val, EPOCHS, BATCH_SIZE)
-plot_history(model_h5, EPOCHS)
+model = create_model(X_train, X_val, y_train, y_val, EPOCHS, BATCH_SIZE)
+plot_history(model, EPOCHS)
+model.save("model.h5")

@@ -39,7 +39,14 @@ Put the `driving_log.csv` file and the `IMG/` folder inside `src/data/`.
 
 ## Setup
 
-To be added.
+Create the Conda environment from the Conda packages, then install the packages
+that were originally installed with pip:
+
+```powershell
+conda create --name environment --file package_list.txt -c conda-forge
+conda activate environment
+python -m pip install -r pip-requirements.txt
+```
 
 ## How to run
 
