@@ -161,6 +161,14 @@ We changed **one setting at a time** and tested every model in the simulator.
 | `float(model.predict(...))` fails with newer NumPy | We take the value with `[0][0]` in `TestSimulation.py` |
 | The Mac simulator is an Intel app and was blocked by macOS | Installed Rosetta and removed the quarantine flag (`xattr -cr`) |
 | Long training time | The validation loss stopped improving early, so we use 10 epochs |
+| A flipped image turns a left curve into a right curve, so the label becomes wrong | When an image is flipped, the steering angle is multiplied by -1 |
+| Applying every augmentation to every image would make the data unrealistic | Each augmentation has a 50% chance, so only part of the images change, each in a different way |
+| Augmented validation images would give a wrong idea of the model's real performance | The batch generator augments only when `is_training=True`; validation images are only preprocessed |
+| The `imgaug` library is not compatible with newer NumPy versions | We wrote the augmentations with OpenCV and NumPy only (`warpAffine`, `flip`), which work on every setup |
+| All the data code was in one long `data_preprocessing.py` file, which was hard to share between team members | We split it into separate files (loading, balancing, augmentation, preprocessing, batch generator) so each member could work on their own part |
+| `package_list.txt` does not include matplotlib and OpenCV, so the code failed with `ModuleNotFoundError` | We installed them with pip in the conda environment (`pip-requirements.txt`) |
+| `conda` was not recognized in the VS Code terminal after installing Miniconda | Ran `conda init powershell` and restarted VS Code |
+| Git refused to pull because of uncommitted local changes, and commits failed with "Author identity unknown" | Set the name and email with `git config --global`, and committed or reset local changes before pulling teammates' work |
 
 ## Setup
 
