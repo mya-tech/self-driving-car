@@ -51,3 +51,12 @@ python -m pip install -r pip-requirements.txt
 ## How to run
 
 To be added.
+
+## Challenges
+
+Sean:
+
+Setting up the environment, because my Python, Conda, and VisualStudio were all using various versions that didn't comport with each other, and my Windows was actually rejecting several pip and package_list installs because they were too new and not fully recognized yet. By using troubleshooting via Copilot and Stackoverflow resources, it took me a while to get them to finally work with each other, which involved downgrading the Python version to 3.12 and using that to make a custom environment folder for Conda and VisualStudio just for this assignment.
+Another challenge was recognizing the bell-curved shape of the histogram. Initially I wasn't sure whether it was a regression or classification-I was leaning towards classification-but after talking with Maryam I was made aware that it is to be a regression rather than classification model.
+
+
